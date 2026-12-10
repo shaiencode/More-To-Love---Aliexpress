@@ -51,7 +51,7 @@ h1 {
 }
 
 .theme-btn:focus-visible,
-h3 a:focus-visible {
+.card h2 a:focus-visible {
   outline: 3px solid #005fcc;
   outline-offset: 3px;
   border-radius: 4px;
@@ -115,19 +115,19 @@ h3 a:focus-visible {
   border-radius: 4px;
 }
 
-h3 {
+.card h2 {
   font-size: 15px;
   line-height: 1.35;
   margin-top: 0;
   margin-bottom: 8px;
 }
 
-h3 a {
+.card h2 a {
   color: #171717;
   text-decoration: none;
 }
 
-h3 a:hover {
+.card h2 a:hover {
   text-decoration: underline;
 }
 
@@ -188,7 +188,6 @@ h3 a:hover {
   white-space: nowrap;
 }
 
-/* Dark Mode */
 body.dark-mode {
   background-color: #121212;
   color: #efede3;
@@ -206,7 +205,7 @@ body.dark-mode .sold-count {
 }
 
 body.dark-mode .rating-row,
-body.dark-mode h3 a {
+body.dark-mode .card h2 a {
   color: #efede3;
 }
 
@@ -225,7 +224,7 @@ body.dark-mode .theme-btn {
 }
 
 body.dark-mode .theme-btn:focus-visible,
-body.dark-mode h3 a:focus-visible {
+body.dark-mode .card h2 a:focus-visible {
   outline-color: #f9cd66;
 }
 
